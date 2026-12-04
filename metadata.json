@@ -1,0 +1,10 @@
+{
+  "name": "Narpavi – Women-Friendly Digital Panchayat",
+  "description": "A bilingual Tamil and English digital panchayat kiosk helping rural women in Tamil Nadu access government documents, scheme eligibility, grievance support, and local governance.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
